@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-navy-950: #0a1930;
+  --color-navy-900: #0f2547;
+  --color-navy-800: #17345f;
+  --color-navy-700: #22477d;
+  --color-navy-100: #e8eef7;
+  --color-navy-50: #f3f6fb;
+
+  --color-gold-600: #967028;
+  --color-gold-500: #b0893e;
+  --color-gold-400: #c8a256;
+  --color-gold-200: #ebd8ab;
+  --color-gold-100: #f5ecda;
+
+  --color-parchment: #f8f5ef;
+  --color-parchment-dark: #eee8dc;
+  --color-ink: #1c2430;
+  --color-slate-muted: #526071;
+
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-lora), ui-serif, Georgia, serif;
+  --font-arabic: var(--font-amiri), "Traditional Arabic", serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f8f5ef;
+  color: #1c2430;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+.font-arabic {
+  font-family: var(--font-arabic);
+  line-height: 1.9;
+}
+
+.font-display {
+  font-family: var(--font-serif);
+}
+
+.islamic-pattern {
+  background-image:
+    radial-gradient(circle at 25% 25%, rgba(200, 162, 86, 0.08) 1px, transparent 1px),
+    radial-gradient(circle at 75% 75%, rgba(200, 162, 86, 0.06) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.paper-card {
+  background-color: #ffffff;
+  border: 1px solid #e4ddd0;
+  box-shadow: 0 2px 12px rgba(15, 37, 71, 0.04);
+}
