@@ -12,7 +12,7 @@ export default function TipsMenelusurPage() {
   return (
     <div>
       <PageHeader
-        eyebrow="Bagian 6 · Bobot 5%"
+        eyebrow="Bagian 6 · Tips Menelusur"
         breadcrumb="Tips Menelusur"
         title="Tips Menelusur & Evaluasi Katalog"
         arabicTitle="إرشادات البحث"

@@ -2,7 +2,6 @@ import Link from "next/link";
 import {
   ArrowRight,
   BookOpen,
-  Calendar,
   Compass,
   Database,
   FileSearch,
@@ -16,6 +15,7 @@ import { KITAB_INTI } from "@/data/kitabInti";
 import { SUMBER_RUJUKAN } from "@/data/sumberRujukan";
 import { DATABASE_DIGITAL } from "@/data/databaseDigital";
 import { CATALOG_ERRORS } from "@/data/tipsMenelusur";
+import { CatalogPartnersSection } from "@/components/CatalogPartners";
 
 const GUIDE_SECTIONS = [
   {
@@ -73,10 +73,6 @@ export default function HomePage() {
               <span className="inline-flex items-center gap-1.5 rounded-full border border-gold-400/45 bg-gold-500/15 px-3 py-1 font-semibold tracking-wider text-gold-200 uppercase">
                 <Compass className="h-3.5 w-3.5" />
                 Subject Guide · {SITE_CONFIG.courseName}
-              </span>
-              <span className="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-white/8 px-3 py-1 text-slate-200">
-                <Calendar className="h-3.5 w-3.5 text-gold-300" />
-                Diperbarui {SITE_CONFIG.lastUpdated}
               </span>
             </div>
 
@@ -205,11 +201,6 @@ export default function HomePage() {
               <div>
                 <span className="font-semibold">Penyusun:</span>{" "}
                 {SITE_CONFIG.authorName}
-              </div>
-              <span className="hidden text-gold-500 sm:inline">•</span>
-              <div>
-                <span className="font-semibold">Terakhir diperbarui:</span>{" "}
-                {SITE_CONFIG.lastUpdated}
               </div>
               <span className="hidden text-gold-500 sm:inline">•</span>
               <div>
@@ -379,7 +370,11 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Katalog Pilihan & Portal Jurnal (mengacu ke referensi com33693.wordpress.com) */}
+      <CatalogPartnersSection />
+
       {/* Quranic Verses Band */}
+      <div className="h-14" />
       <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid gap-5 md:grid-cols-3">
           {SITE_CONFIG.quranQuotes.map((q) => (

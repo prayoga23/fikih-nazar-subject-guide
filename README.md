@@ -7,7 +7,7 @@ Website **Subject Guide** berbasis web untuk mata kuliah **Layanan Rujukan Islam
 
 ## Struktur Halaman
 
-1. **Beranda (`/`)** — Ruang lingkup bidang kajian, sasaran pengguna, tanggal terakhir diperbarui (`28 Desember 2026`), peta 7 pokok bahasan fikih nazar, serta ayat Al-Qur'an landasan nazar.
+1. **Beranda (`/`)** — Ruang lingkup bidang kajian, sasaran pengguna, peta 7 pokok bahasan fikih nazar, katalog pilihan & portal jurnal (OPAC Perpusnas, WorldCat, Fihrist, JSTOR, SINTA, EBSCO, BRILL, Project MUSE), serta ayat Al-Qur'an landasan nazar.
 2. **Kitab Inti (`/kitab-inti`)** — Bagan interaktif hubungan **Matan → Syarah → Hasyiyah** lintas mazhab serta katalog **19 kitab inti** (Syafi'i, Hanafi, Maliki, Hanbali, Fikih Perbandingan, Hadis Ahkam, Tafsir Ahkam) lengkap dengan tautan unduh PDF (Archive.org) dan teks digital (Shamela.ws).
 3. **Sumber Rujukan (`/sumber-rujukan`)** — **6 karya rujukan** (kamus biografi, bibliografi turats, ensiklopedia fikih, dan leksikon bahasa Arab) beserta langkah cara memakainya.
 4. **Database (`/database`)** — **6 database dan perpustakaan digital** lengkap dengan contoh pencarian nyata.

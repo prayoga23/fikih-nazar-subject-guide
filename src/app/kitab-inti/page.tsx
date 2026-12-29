@@ -12,7 +12,7 @@ export default function KitabIntiPage() {
   return (
     <div>
       <PageHeader
-        eyebrow="Bagian 2 · Bobot 20%"
+        eyebrow="Bagian 2 · Kitab Inti"
         breadcrumb="Kitab Inti"
         title="Kitab Inti Fikih Nazar & Bagan Silsilah"
         arabicTitle="أمهات الكتب في النذر"

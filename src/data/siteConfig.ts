@@ -11,7 +11,6 @@ export const SITE_CONFIG = {
   contactEmail: "putri.malva@gmail.com",
   libraryNote:
     "Ganti alamat surel dan nomor layanan perpustakaan di bawah ini setelah mendapat izin resmi dari pustakawan setempat.",
-  lastUpdated: "28 Desember 2026",
   courseName: "Layanan Rujukan Islam (LRI)",
   audience: [
     "Mahasiswa Ilmu Perpustakaan & Informasi serta Fakultas Syariah",

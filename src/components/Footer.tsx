@@ -1,6 +1,7 @@
 import Link from "next/link";
-import { Mail, BookOpen, Calendar, ArrowUpRight } from "lucide-react";
+import { Mail, BookOpen, ArrowUpRight } from "lucide-react";
 import { NAV_ITEMS, SITE_CONFIG } from "@/data/siteConfig";
+import { JOURNAL_LOGOS } from "@/data/partnerLogos";
 
 export function Footer() {
   const quote = SITE_CONFIG.quranQuotes[0];
@@ -75,11 +76,6 @@ export function Footer() {
               <span>{SITE_CONFIG.contactEmail}</span>
             </a>
 
-            <div className="mt-5 flex items-center gap-2 text-xs text-slate-400">
-              <Calendar className="h-3.5 w-3.5 text-gold-400" />
-              <span>Terakhir diperbarui: {SITE_CONFIG.lastUpdated}</span>
-            </div>
-
             <Link
               href="/kontak"
               className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-gold-300 hover:text-gold-200"
@@ -87,6 +83,29 @@ export function Footer() {
               Kirim pertanyaan lewat formulir pustakawan
               <ArrowUpRight className="h-4 w-4" />
             </Link>
+          </div>
+        </div>
+
+        {/* Partner & Journal Logos (matching reference site) */}
+        <div className="mt-10 border-t border-white/12 pt-8">
+          <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-5">
+            {JOURNAL_LOGOS.map((logo) => (
+              <a
+                key={logo.id}
+                href={logo.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                title={logo.name}
+                className="flex h-14 w-28 items-center justify-center rounded-lg bg-white p-2 shadow-sm transition-transform hover:-translate-y-0.5 sm:h-15 sm:w-32"
+              >
+                <img
+                  src={logo.src}
+                  alt={logo.alt}
+                  className="max-h-10 w-auto max-w-full object-contain"
+                  loading="lazy"
+                />
+              </a>
+            ))}
           </div>
         </div>
       </div>

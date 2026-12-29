@@ -44,7 +44,7 @@ export default function KoleksiKhususPage() {
   return (
     <div>
       <PageHeader
-        eyebrow="Bagian 5 · Bobot 10%"
+        eyebrow="Bagian 5 · Koleksi Khusus"
         breadcrumb="Koleksi Khusus"
         title="Koleksi Khusus: Naskah Kuno & Kitab Lama Fikih"
         arabicTitle="المخطوطات والكتب النادرة"
@@ -171,7 +171,7 @@ export default function KoleksiKhususPage() {
               <p className="mt-1 text-sm text-slate-600">
                 Tambahkan minimal 3 foto asli hasil kunjungan Anda (letakkan di
                 folder <code>public/images/</code>) untuk melengkapi penilaian
-                komponen Koleksi Khusus (bobot 10%).
+                komponen Koleksi Khusus.
               </p>
             </div>
           </div>

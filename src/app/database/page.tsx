@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Database, ExternalLink, SearchCheck, ShieldCheck } from "lucide-react";
 import { PageHeader } from "@/components/PageHeader";
 import { DATABASE_DIGITAL } from "@/data/databaseDigital";
+import { CatalogPartnersSection } from "@/components/CatalogPartners";
 
 export const metadata: Metadata = {
   title: "Database & Perpustakaan Digital",
@@ -134,6 +135,10 @@ export default function DatabasePage() {
             </article>
           ))}
         </div>
+      </div>
+
+      <div className="-mt-12">
+        <CatalogPartnersSection />
       </div>
     </div>
   );
