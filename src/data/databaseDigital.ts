@@ -3,6 +3,11 @@ export interface DatabaseItem {
   name: string;
   arabicName?: string;
   url: string;
+  shortSubtitle: string;
+  logoSrc: string;
+  logoAlt: string;
+  logoBg?: string;
+  iconSrc: string;
   accessType: "Gratis / Open Access" | "Gratis (Registrasi Opsional)";
   contentTypes: string[];
   description: string;
@@ -21,6 +26,11 @@ export const DATABASE_DIGITAL: DatabaseItem[] = [
     name: "Maktabah Syamilah",
     arabicName: "المكتبة الشاملة",
     url: "https://shamela.ws",
+    shortSubtitle: "Teks Arab Digital & Kitab 4 Mazhab",
+    logoSrc: "/images/logos/shamela-og.png",
+    logoAlt: "Logo Maktabah Syamilah (المكتبة الشاملة)",
+    logoBg: "#f6f0e6",
+    iconSrc: "/images/logos/shamela-icon.png",
     accessType: "Gratis / Open Access",
     contentTypes: ["Teks Arab Digital", "Kitab Fikih 4 Mazhab", "Tafsir & Hadis", "Syarah & Hasyiyah"],
     description:
@@ -45,6 +55,11 @@ export const DATABASE_DIGITAL: DatabaseItem[] = [
     name: "Internet Archive",
     arabicName: "أرشيف الإنترنت",
     url: "https://archive.org",
+    shortSubtitle: "PDF Scan Cetakan Asli & Manuskrip",
+    logoSrc: "/images/logos/internet-archive.png",
+    logoAlt: "Logo Internet Archive",
+    logoBg: "#ffffff",
+    iconSrc: "/images/logos/internet-archive-icon.png",
     accessType: "Gratis / Open Access",
     contentTypes: ["PDF Scan Cetakan Asli", "Manuskrip", "Buku Akademik", "Koleksi Waqfeya"],
     description:
@@ -69,6 +84,11 @@ export const DATABASE_DIGITAL: DatabaseItem[] = [
     name: "Khastara Perpusnas RI",
     arabicName: "خزانة التراث الأندونيسي",
     url: "https://khastara.perpusnas.go.id",
+    shortSubtitle: "Naskah Kuno Nusantara (Perpusnas RI)",
+    logoSrc: "/images/logos/opac-perpusnas.png",
+    logoAlt: "Logo Perpustakaan Nasional RI — Khastara",
+    logoBg: "#ffffff",
+    iconSrc: "/images/logos/opac-perpusnas.png",
     accessType: "Gratis / Open Access",
     contentTypes: ["Naskah Kuno Nusantara", "Kitab Langka", "Aksara Arab, Pegon, Jawi"],
     description:
@@ -93,6 +113,11 @@ export const DATABASE_DIGITAL: DatabaseItem[] = [
     name: "Sunnah.com",
     arabicName: "موقع السنة",
     url: "https://sunnah.com",
+    shortSubtitle: "Basis Data Hadis Primer & Nomor Baku",
+    logoSrc: "/images/logos/sunnah-logo.png",
+    logoAlt: "Logo Sunnah.com",
+    logoBg: "#2c5e61",
+    iconSrc: "/images/logos/sunnah-og.png",
     accessType: "Gratis / Open Access",
     contentTypes: ["Hadis Primer", "Arab & Terjemahan Inggris", "Nomor Referensi Standar"],
     description:
@@ -117,6 +142,11 @@ export const DATABASE_DIGITAL: DatabaseItem[] = [
     name: "Al-Maktabah al-Waqfiyyah",
     arabicName: "المكتبة الوقفية",
     url: "https://waqfeya.net",
+    shortSubtitle: "Katalog PDF Terverifikasi & Tahqiq",
+    logoSrc: "/images/logos/waqfeya.png",
+    logoAlt: "Logo Al-Maktabah al-Waqfiyyah (المكتبة الوقفية)",
+    logoBg: "#ffffff",
+    iconSrc: "/images/logos/waqfeya.png",
     accessType: "Gratis / Open Access",
     contentTypes: ["Katalog PDF Terverifikasi", "Metadata Tahqiq Lengkap", "Link Unduh Langsung"],
     description:
@@ -141,6 +171,11 @@ export const DATABASE_DIGITAL: DatabaseItem[] = [
     name: "Turath.io",
     arabicName: "منصة تراث",
     url: "https://app.turath.io",
+    shortSubtitle: "Pembaca Kitab Klasik & Daftar Isi Cepat",
+    logoSrc: "/images/logos/turath-icon.png",
+    logoAlt: "Logo Turath.io (منصة تراث)",
+    logoBg: "#ffffff",
+    iconSrc: "/images/logos/turath-icon.png",
     accessType: "Gratis / Open Access",
     contentTypes: ["Pembaca Teks Arab Modern", "Daftar Isi Interaktif", "Pencarian Cepat"],
     description:

@@ -1,38 +1,26 @@
+import { DATABASE_DIGITAL } from "./databaseDigital";
+
 export interface PartnerLogo {
   id: string;
   name: string;
+  arabicName?: string;
   subtitle: string;
   url: string;
   src: string;
   alt: string;
+  bg?: string;
 }
 
-export const CATALOG_LOGOS: PartnerLogo[] = [
-  {
-    id: "opac-perpusnas",
-    name: "OPAC Perpustakaan Nasional",
-    subtitle: "Katalog Daring Perpusnas RI",
-    url: "https://opac.perpusnas.go.id/",
-    src: "/images/logos/opac-perpusnas.png",
-    alt: "Logo OPAC Perpustakaan Nasional RI",
-  },
-  {
-    id: "worldcat",
-    name: "WorldCat",
-    subtitle: "Katalog Gabungan Perpustakaan Dunia",
-    url: "https://search.worldcat.org/",
-    src: "/images/logos/worldcat.png",
-    alt: "Logo OCLC WorldCat",
-  },
-  {
-    id: "fihrist",
-    name: "Union Catalog of Islamic Manuscripts",
-    subtitle: "Katalog Induk Manuskrip Islam (Fihrist)",
-    url: "https://www.fihrist.org.uk/",
-    src: "/images/logos/union-catalog-islamic-manuscripts.png",
-    alt: "Logo Fihrist Union Catalog of Islamic Manuscripts",
-  },
-];
+export const CATALOG_LOGOS: PartnerLogo[] = DATABASE_DIGITAL.map((db) => ({
+  id: db.id,
+  name: db.name,
+  arabicName: db.arabicName,
+  subtitle: db.shortSubtitle,
+  url: db.url,
+  src: db.logoSrc,
+  alt: db.logoAlt,
+  bg: db.logoBg,
+}));
 
 export const JOURNAL_LOGOS: PartnerLogo[] = [
   {

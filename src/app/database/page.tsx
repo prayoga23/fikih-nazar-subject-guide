@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Database, ExternalLink, SearchCheck, ShieldCheck } from "lucide-react";
+import { ExternalLink, SearchCheck, ShieldCheck } from "lucide-react";
 import { PageHeader } from "@/components/PageHeader";
 import { DATABASE_DIGITAL } from "@/data/databaseDigital";
 import { CatalogPartnersSection } from "@/components/CatalogPartners";
@@ -26,12 +26,18 @@ export default function DatabasePage() {
           {DATABASE_DIGITAL.map((db, idx) => (
             <article
               key={db.id}
+              id={`db-${db.id}`}
               className="paper-card overflow-hidden rounded-2xl transition-shadow hover:shadow-md"
             >
               <div className="border-b border-parchment-dark bg-navy-900 px-6 py-5 text-white sm:flex sm:items-center sm:justify-between">
                 <div className="flex items-start gap-3.5">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-gold-400/40 bg-navy-800 text-gold-300">
-                    <Database className="h-5 w-5" />
+                  <span className="flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-gold-400/40 bg-white p-1.5 shadow-sm">
+                    <img
+                      src={db.iconSrc}
+                      alt={db.logoAlt}
+                      className="h-full w-full object-contain"
+                      loading="lazy"
+                    />
                   </span>
                   <div>
                     <div className="flex flex-wrap items-center gap-2">
@@ -138,7 +144,7 @@ export default function DatabasePage() {
       </div>
 
       <div className="-mt-12">
-        <CatalogPartnersSection />
+        <CatalogPartnersSection showDatabaseGrid={false} />
       </div>
     </div>
   );
